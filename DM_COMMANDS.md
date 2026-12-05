@@ -22,7 +22,7 @@ It works over LoRa and via MQTT gateways.
   Default is `I3`.
 - `M`: minimum magnitude, decimals allowed, e.g. `M6.5`.
 - `place`: the rest of the message is matched against the English epicenter name
-  (substring match, case-insensitive). `Miyagi` matches both onshore Miyagi and
+  (substring match, case-insensitive). A prefecture name alone also works as a filter (e.g. `Miyagi` matches both onshore Miyagi and offshore "Off Miyagi"). `Miyagi` matches both onshore Miyagi and
   offshore "Off Miyagi"; `Off Miyagi` matches offshore only, including forms such
   as "Off East of Miyagi".
 
@@ -184,7 +184,7 @@ Recent tsunami warnings and advisories, including liftings, newest first.
 Warnings and advisories **currently in effect**.
 
 - `L`: minimum warning level, e.g. `L2`. Omit it to get everything.
-- `place`: matched against the English area name. Area names end with the
+- `place`: matched against the English area name. A prefecture name alone also works as a filter (e.g. `TOYAMA` alone matches all areas in Toyama Prefecture). Area names end with the
   prefecture, so `Tokyo` matches all Tokyo areas including the Izu and Ogasawara
   islands, `Tokyo Region` matches the mainland part only, and `Ogasawara`
   matches the Ogasawara Islands only.
