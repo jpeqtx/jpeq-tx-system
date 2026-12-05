@@ -161,3 +161,12 @@ MIT License. `LICENSE` を参照。
 ## 作者
 
 YNGMT
+
+## DMクエリコマンド
+
+Meshtasticのダイレクトメッセージ（DM）で、JPEQに情報を問い合わせることができます。JPEQノード宛てに `#EQ5` のようなコマンドをDMで送ると、直近の地震情報がDMで返ってきます。気象警報、津波の履歴、台風、河川洪水、火山も同じ方法で問い合わせできます。
+
+詳細:
+
+- 日本語: [DM_COMMANDS_JA.md](DM_COMMANDS_JA.md)
+- English: [DM_COMMANDS.md](DM_COMMANDS.md)
