@@ -183,7 +183,7 @@ Recent tsunami warnings and advisories, including liftings, newest first.
 
 Warnings and advisories **currently in effect**.
 
-- `L`: minimum warning level, e.g. `L2`. Omit it to get everything.
+- `L`: minimum warning level, e.g. `L2`. Omit it to get level 3 and above (warnings). Specify `L2` if you also want advisories.
 - `place`: matched against the English area name. A prefecture name alone also works as a filter (e.g. `OKINAWA` alone matches all areas in Okinawa Prefecture). Area names end with the
   prefecture, so `Tokyo` matches all Tokyo areas including the Izu and Ogasawara
   islands, `Tokyo Region` matches the mainland part only, and `Ogasawara`
