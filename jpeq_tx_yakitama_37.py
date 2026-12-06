@@ -7733,7 +7733,7 @@ FONT_HEADER = ("Segoe UI", 20, "bold")
 class JPEQApp(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("JPEQ TX v3.6 - Control Panel")
+        self.title("JPEQ TX v3.7 - Control Panel")
         self.geometry("1024x768")
         try:
             self.state('zoomed')
